@@ -1,1 +1,3 @@
 # enterprise-support-assistant
+
+This prototype demonstrates how a company could upload documentation and deploy a grounded AI assistant for customer support, sales enablement, or field technicians. It includes retrieval-based generation to ensure responses are based only on company documents, and the architecture can support security controls like tenant isolation and role-based access in production

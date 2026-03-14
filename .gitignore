@@ -1,0 +1,70 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+*.pyo
+
+# Virtual environments
+venv/
+.env/
+env/
+ENV/
+
+# -------------------------
+# Environment variables
+# -------------------------
+.env
+.env.*
+
+# -------------------------
+# Jupyter / notebooks
+# -------------------------
+.ipynb_checkpoints/
+
+# -------------------------
+# OS files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Logs
+# -------------------------
+*.log
+
+# -------------------------
+# Vector database / embeddings
+# -------------------------
+vector_store/
+chroma/
+chromadb/
+
+# -------------------------
+# Uploaded company documents
+# -------------------------
+data/docs/
+
+# -------------------------
+# Build / cache
+# -------------------------
+build/
+dist/
+.eggs/
+*.egg-info/
+
+# -------------------------
+# IDE / Editor
+# -------------------------
+.vscode/
+.idea/
+
+# -------------------------
+# Temporary files
+# -------------------------
+*.tmp
+*.swp
+*.swo
